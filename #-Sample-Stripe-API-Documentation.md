@@ -1,5 +1,3 @@
-# Sample Stripe API Documentation
-
 # Introduction
 * What is Stripe?
 Stripe is a platform that allows merchants to accept various payment methods online, with customizable tools and security features. 
