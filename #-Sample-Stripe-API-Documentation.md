@@ -14,3 +14,21 @@ https://docs.stripe.com/keys
 * If a request includes a deleted or expired key, Stripe returns an 
     [authentication error](https://docs.stripe.com/error-handling#authentication-errors).
 
+# Requests and Responses of Stripe API
+What are the requests you can use?
+What is the response you can expect?
+
+# Functionality
+What can you do using Stripe API?
+
+As a developer, you can use this API:
+ - to check the balance on your credit card
+ - 
+
+
+
+
+
+
+
+
