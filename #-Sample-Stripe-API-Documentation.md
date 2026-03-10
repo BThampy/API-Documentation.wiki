@@ -3,7 +3,7 @@
 Stripe is a platform that allows merchants to accept various payment methods online, with customizable tools and security features. 
 
 # How to connect to Stripe API?
-To connect to the Stripe API, use the base URL: https://api.stripe.com
+To connect to the Stripe API, use the base URL: _https://api.stripe.com_ .
 Register in Stripe to get full access.
 
 # How to Authenticate the Stripe API?
