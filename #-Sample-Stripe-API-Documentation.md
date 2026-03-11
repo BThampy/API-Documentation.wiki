@@ -26,7 +26,7 @@ As a developer, you can use this API:
  
 ### Balance
  * You can use the Balance request to find the balance amount available on the credit card
-    GET operation is only possible for this operation.
+    `GET `operation is only possible for this operation.
     End point for this operation: `{{baseUrl}}/v1/balance`
 
 
