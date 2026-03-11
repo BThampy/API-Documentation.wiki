@@ -1,12 +1,12 @@
-# Introduction
+## Introduction
 * What is Stripe?
 Stripe is a platform that allows merchants to accept various payment methods online, with customizable tools and security features. 
 
-# How to connect to Stripe API?
+## How to connect to Stripe API?
 * To connect to the Stripe API, use the base URL: https://api.stripe.com.
 * Register in Stripe to get full access.
 
-# How to Authenticate the Stripe AP
+## How to Authenticate the Stripe AP
 The Stripe API supports multiple authentication methods. Stripe authenticates your API requests using your account’s API keys. 
 https://docs.stripe.com/keys 
 * If a request doesn’t include a valid key, Stripe returns an 
@@ -14,11 +14,11 @@ https://docs.stripe.com/keys
 * If a request includes a deleted or expired key, Stripe returns an 
     [authentication error](https://docs.stripe.com/error-handling#authentication-errors).
 
-# Requests and Responses of Stripe API
+## Requests and Responses of Stripe API
 What are the requests you can use?
 What is the response you can expect?
 
-# Functionality
+## Functionality
 What can you do using Stripe API?
 
 As a developer, you can use this API:
@@ -65,7 +65,9 @@ As a developer, you can use this API:
     `}`
 `}`
 
+### Parameters
 
+* Parameter Values: Type, Mandatory/Optional, Value Types
 
 
 
