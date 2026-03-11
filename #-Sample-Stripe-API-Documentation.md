@@ -6,7 +6,7 @@ Stripe is a platform that allows merchants to accept various payment methods onl
 * To connect to the Stripe API, use the base URL: https://api.stripe.com.
 * Register in Stripe to get full access.
 
-## How to Authenticate the Stripe AP
+## How to Authenticate the Stripe API
 The Stripe API supports multiple authentication methods. Stripe authenticates your API requests using your account’s API keys. 
 https://docs.stripe.com/keys 
 * If a request doesn’t include a valid key, Stripe returns an 
@@ -29,6 +29,8 @@ As a developer, you can use this API:
  `GET `operation is only possible for this operation.
   End point for this operation: `{{baseUrl}}/v1/balance`
  * When we press SEND
+
+### Response
  * Response will send back the standard code :  `  "object": "balance",`
     `"available": [`
         `{`
