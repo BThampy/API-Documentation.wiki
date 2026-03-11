@@ -28,8 +28,42 @@ As a developer, you can use this API:
  * You can use the Balance request to find the balance amount available on the credit card
  `GET `operation is only possible for this operation.
   End point for this operation: `{{baseUrl}}/v1/balance`
-
-
+ * When we press SEND
+ * Response will send back the standard code :  `  "object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"refund_and_dispute_prefunding": {`
+        `"available": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "usd"`
+            `}`
+        `],`
+        `"pending": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "usd"`
+            `}`
+        `]`
+    `}`
+`}`
 
 
 
